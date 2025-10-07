@@ -9,4 +9,10 @@ export const style = {
     home: {
         main: "flex flex-col "
     },
+    header: {
+        nav2: "bg-gray-800 text-white p-40 flex items-center gap-45",
+        h1: "text-2xl font-bold",
+        h2: "text-sm text-gray-300",
+        logo: "w-30 h-32 object-cover rounded-full border-4 border-white mr-4"
+    }
 };
