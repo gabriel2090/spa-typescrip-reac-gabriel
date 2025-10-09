@@ -9,8 +9,6 @@ const home = () => {
             <header>{header()}</header>
             <section>{section()}</section>
             <section>a</section>
-            <section>a</section>
-            <section>a</section>
             <footer>f</footer>
         </main>
     );

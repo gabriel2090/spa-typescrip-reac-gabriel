@@ -9,15 +9,15 @@ export const style = {
         main: "flex flex-col "
     },
     header: {
-        nav2: "bg-gray-800 text-white p-45 flex items-center gap-45",
-        div : "display: flex; align-items: center; justify-content: center;",
+        nav2: "bg-gray-800 text-white p-45 flex items-center gap-45 justify-center",
+        div: "flex text-center align-center flex-col",
         h1: "text-4xl font-bold ",
         h2: "text-sm text-gray-300 ",
         logo: "w-50 h-70 object-cover  border-2 border-white mr-4"
     },
     section: {
         div: "max-w-4xl mx-auto p-8",
-        nav : "p-8",
+        nav: "p-8",
         h1: "text-3xl font-bold mb-4",
         h2: "text-xl font-semibold mb-2",
         p: "text-gray-700 mb-6",

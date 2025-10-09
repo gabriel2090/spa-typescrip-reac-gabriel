@@ -9,6 +9,7 @@ createRoot(document.getElementById('root')!).render(
       <Route path='/' element={<Home />} />
 
 
+
       // rutas no encontradas
       <Route path='*' element={<main><p>page not found</p><a href="/">go to home</a></main>} />
 
