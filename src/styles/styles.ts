@@ -14,5 +14,12 @@ export const style = {
         h1: "text-2xl font-bold",
         h2: "text-sm text-gray-300",
         logo: "w-30 h-32 object-cover rounded-full border-4 border-white mr-4"
+    },
+    section: {
+        nav : "p-8",
+        h1: "text-3xl font-bold mb-4",
+        h2: "text-xl font-semibold mb-2",
+        p: "text-gray-700 mb-6",
+        img: "w-full h-auto rounded-lg shadow-md"
     }
 };

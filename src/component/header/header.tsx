@@ -5,11 +5,11 @@ const header = () => {
         <nav className={style.header.nav2}>"
             <img src={logo} alt="" className={style.header.logo}/>
             <div>
-                <h1 className={style.header.h1}>"
-                    cara del header
+                <h1 className={style.header.h1}>
+                    pagina de petro
                 </h1>
                 <h2 className={style.header.h2}>"
-                    descripcion del header
+                    presidente de colombia
                 </h2>
             </div>
         </nav>
