@@ -1,5 +1,5 @@
-import { style } from '../../styles/styles';
-
+import { style } from '../../Styles/Style';
+import Boton from '../BOTON/BOTON';
 import logo from '../../assets/image 147.png'
 
 const Navbar = () => {
@@ -11,8 +11,12 @@ const Navbar = () => {
                 <a href="/documentacion" className={style.navbar.linkItem}>Doc</a>
                 <a href="/personajes" className={style.navbar.linkItem}>Personajes</a>
                 <a href="/armas" className={style.navbar.linkItem}>Armas</a>
-                <a href="/vehiculos" className={style.navbar.linkItem}>Vehículos</a>
-                <a href="/login-register" className={style.navbar.linkItem}>Login/Register</a>
+                <a href="/login-register" >
+                    <Boton contenido="login" fondo={0}/>
+                </a>
+                <a href="/login-register" >
+                    <Boton contenido="register" fondo={0}/>
+                </a>
             </div>
         </nav>
     );

@@ -1,20 +1,20 @@
-import { style } from "../../styles/styles";
+import { style } from "../../Styles/Style";
 import logo from '../../assets/Presidente_Gustavo_Petro_Urrego.jpg'
 
-const header = () => {
+const Header = () => {
     return (
         <nav className={style.header.nav2}>
             <img src={logo} alt="" className={style.header.logo} />
             <div className={style.header.div}>
                 <h1 className={style.header.h1}>
-                    pagina de petro
+                    PAGINA SOBRE GUSTAVO PETRO
                 </h1>
                 <h2 className={style.header.h2}>
-                    presidente de colombia
+                    Presidente de colombia
                 </h2>
             </div>
         </nav>
     );
 }
 
-export default header;
+export default Header;

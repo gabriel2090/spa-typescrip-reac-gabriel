@@ -1,10 +1,10 @@
 import logo from '../../assets/Petro-Joven-1.jpg';
-import { style } from '../../styles/styles';
-const quien_es = () => {
+import { style } from '../../Styles/Style';
+const Section = () => {
     return (
         <nav className={style.section.nav}>
             <div className={style.section.div}>
-                <h1 className={style.section.h1}>quien es petro</h1>
+                <h1 className={style.section.h1}>QUIEN ES PETRO</h1>
                 <h2 className={style.section.h2}>Gustavo Francisco Petro Urrego </h2>
                 <p className={style.section.p}>
                     <p>
@@ -53,4 +53,4 @@ const quien_es = () => {
     );
 };
 
-export default quien_es;
+export default Section;

@@ -1,3 +1,5 @@
+
+
 export const style = {
     navbar: {
         nav: "backdrop-blur-md bg-white/40 border-b border-white/20 sticky top-0 z-50 shadow-sm flex items-center justify-between px-8 py-4 w-full",
@@ -22,6 +24,23 @@ export const style = {
         h2: "text-xl font-semibold mb-2",
         p: "text-gray-700 mb-6",
         img: "w-full h-auto rounded-lg shadow-md"
+    },
+    footer: {
+        nav:  "bg-gray-800 text-white p-45 flex items-center gap-45 justify-center",
+        div: "flex text-center align-center flex-col",
+        footer: "text-sm text-gray-300 ",
+        p: "mb-2"
+    },
+    boton: {
+        fondo1: "bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded transition-all duration-300",
+        fondo2: "bg-green-500 hover:bg-green-700 text-white font-bold py-2 px-4 rounded transition-colors duration-300",
+        fondo3: "bg-red-500 hover:bg-red-700 text-white font-bold py-2 px-4 rounded",
+    },
+    loginRegister: {
+        main: "flex flex-col items-center justify-center min-h-screen bg-gray-100",
+        h1: "text-3xl font-bold mb-6",
+        p: "text-gray-700 mb-6",
+        section: "bg-white p-8 rounded-lg shadow-md w-full max-w-md",
+        form: "space-y-4",
     }
 };
-
