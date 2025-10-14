@@ -5,7 +5,7 @@ import logo from '../../assets/image 147.png'
 const Navbar = () => {
     return (
         <nav className={style.navbar.nav}>
-            <img src={logo} alt="logo" className={style.navbar.logo} />
+            <a href="/"><img src={logo} alt="logo" className={style.navbar.logo} /></a>
 
             <div className={style.navbar.links}>
                 <a href="/documentacion" className={style.navbar.linkItem}>Doc</a>
